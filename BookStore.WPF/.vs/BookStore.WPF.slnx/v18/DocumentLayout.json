@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Diana\\Desktop\\BookStore\\BookStore.WPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{204766D1-549A-468E-BFB4-32F7C85ECBBA}|BookStore.WPF\\BookStore.WPF.csproj|c:\\users\\diana\\desktop\\bookstore\\bookstore.wpf\\bookstore.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{204766D1-549A-468E-BFB4-32F7C85ECBBA}|BookStore.WPF\\BookStore.WPF.csproj|solutionrelative:bookstore.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{204766D1-549A-468E-BFB4-32F7C85ECBBA}|BookStore.WPF\\BookStore.WPF.csproj|c:\\users\\diana\\desktop\\bookstore\\bookstore.wpf\\bookstore.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{204766D1-549A-468E-BFB4-32F7C85ECBBA}|BookStore.WPF\\BookStore.WPF.csproj|solutionrelative:bookstore.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Diana\\Desktop\\BookStore\\BookStore.WPF\\BookStore.WPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BookStore.WPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Diana\\Desktop\\BookStore\\BookStore.WPF\\BookStore.WPF\\MainWindow.xaml",
+              "RelativeToolTip": "BookStore.WPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T18:04:14.409Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Diana\\Desktop\\BookStore\\BookStore.WPF\\BookStore.WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BookStore.WPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Diana\\Desktop\\BookStore\\BookStore.WPF\\BookStore.WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BookStore.WPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:04:13.99Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
