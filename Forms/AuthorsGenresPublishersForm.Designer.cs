@@ -9,16 +9,16 @@ partial class AuthorsGenresPublishersForm
     private Label lblTitle = null!;
     private Label lblAuthors = null!;
     private DataGridView gridAuthors = null!;
-    private Label lblGenres = null!;
-    private DataGridView gridGenres = null!;
-    private Label lblPublishers = null!;
-    private DataGridView gridPublishers = null!;
     private Button btnAddAuthor = null!;
     private Button btnEditAuthor = null!;
     private Button btnDeleteAuthor = null!;
+    private Label lblGenres = null!;
+    private DataGridView gridGenres = null!;
     private Button btnAddGenre = null!;
     private Button btnEditGenre = null!;
     private Button btnDeleteGenre = null!;
+    private Label lblPublishers = null!;
+    private DataGridView gridPublishers = null!;
     private Button btnAddPublisher = null!;
     private Button btnEditPublisher = null!;
     private Button btnDeletePublisher = null!;
@@ -33,97 +33,134 @@ partial class AuthorsGenresPublishersForm
     private void InitializeComponent()
     {
         lblTitle = new Label();
+        lblAuthors = new Label();
+        gridAuthors = new DataGridView();
+        btnAddAuthor = new Button();
+        btnEditAuthor = new Button();
+        btnDeleteAuthor = new Button();
+        lblGenres = new Label();
+        gridGenres = new DataGridView();
+        btnAddGenre = new Button();
+        btnEditGenre = new Button();
+        btnDeleteGenre = new Button();
+        lblPublishers = new Label();
+        gridPublishers = new DataGridView();
+        btnAddPublisher = new Button();
+        btnEditPublisher = new Button();
+        btnDeletePublisher = new Button();
+        btnBack = new Button();
+
+        // lblTitle
         lblTitle.AutoSize = true;
+        lblTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
         lblTitle.Location = new Point(24, 18);
         lblTitle.Text = "Авторы, жанры и издательства";
-        lblAuthors = new Label();
+
+        // Авторы
         lblAuthors.AutoSize = true;
-        lblAuthors.Location = new Point(24, 52);
+        lblAuthors.Location = new Point(24, 58);
         lblAuthors.Text = "Авторы";
-        gridAuthors = new DataGridView();
-        gridAuthors.Location = new Point(24, 76);
-        gridAuthors.Size = new Size(600, 260);
+
+        gridAuthors.Location = new Point(24, 82);
+        gridAuthors.Size = new Size(600, 120);
         gridAuthors.ReadOnly = true;
         gridAuthors.AllowUserToAddRows = false;
+        gridAuthors.AllowUserToDeleteRows = false;
+        gridAuthors.MultiSelect = false;
+        gridAuthors.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
         gridAuthors.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-        lblGenres = new Label();
-        lblGenres.AutoSize = true;
-        lblGenres.Location = new Point(24, 86);
-        lblGenres.Text = "Жанры";
-        gridGenres = new DataGridView();
-        gridGenres.Location = new Point(24, 76);
-        gridGenres.Size = new Size(600, 260);
-        gridGenres.ReadOnly = true;
-        gridGenres.AllowUserToAddRows = false;
-        gridGenres.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-        lblPublishers = new Label();
-        lblPublishers.AutoSize = true;
-        lblPublishers.Location = new Point(24, 120);
-        lblPublishers.Text = "Издательства";
-        gridPublishers = new DataGridView();
-        gridPublishers.Location = new Point(24, 76);
-        gridPublishers.Size = new Size(600, 260);
-        gridPublishers.ReadOnly = true;
-        gridPublishers.AllowUserToAddRows = false;
-        gridPublishers.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-        btnAddAuthor = new Button();
-        btnAddAuthor.Location = new Point(24, 390);
+        gridAuthors.RowHeadersVisible = false;
+
+        btnAddAuthor.Location = new Point(24, 210);
         btnAddAuthor.Size = new Size(190, 32);
         btnAddAuthor.Text = "Добавить автора";
-        btnEditAuthor = new Button();
-        btnEditAuthor.Location = new Point(234, 390);
+
+        btnEditAuthor.Location = new Point(234, 210);
         btnEditAuthor.Size = new Size(190, 32);
         btnEditAuthor.Text = "Изменить автора";
-        btnDeleteAuthor = new Button();
-        btnDeleteAuthor.Location = new Point(24, 432);
-        btnDeleteAuthor.Size = new Size(190, 32);
+
+        btnDeleteAuthor.Location = new Point(444, 210);
+        btnDeleteAuthor.Size = new Size(180, 32);
         btnDeleteAuthor.Text = "Удалить автора";
-        btnAddGenre = new Button();
-        btnAddGenre.Location = new Point(234, 432);
+
+        // Жанры
+        lblGenres.AutoSize = true;
+        lblGenres.Location = new Point(24, 260);
+        lblGenres.Text = "Жанры";
+
+        gridGenres.Location = new Point(24, 284);
+        gridGenres.Size = new Size(600, 120);
+        gridGenres.ReadOnly = true;
+        gridGenres.AllowUserToAddRows = false;
+        gridGenres.AllowUserToDeleteRows = false;
+        gridGenres.MultiSelect = false;
+        gridGenres.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+        gridGenres.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+        gridGenres.RowHeadersVisible = false;
+
+        btnAddGenre.Location = new Point(24, 412);
         btnAddGenre.Size = new Size(190, 32);
         btnAddGenre.Text = "Добавить жанр";
-        btnEditGenre = new Button();
-        btnEditGenre.Location = new Point(24, 474);
+
+        btnEditGenre.Location = new Point(234, 412);
         btnEditGenre.Size = new Size(190, 32);
         btnEditGenre.Text = "Изменить жанр";
-        btnDeleteGenre = new Button();
-        btnDeleteGenre.Location = new Point(234, 474);
-        btnDeleteGenre.Size = new Size(190, 32);
+
+        btnDeleteGenre.Location = new Point(444, 412);
+        btnDeleteGenre.Size = new Size(180, 32);
         btnDeleteGenre.Text = "Удалить жанр";
-        btnAddPublisher = new Button();
-        btnAddPublisher.Location = new Point(24, 516);
+
+        // Издательства
+        lblPublishers.AutoSize = true;
+        lblPublishers.Location = new Point(24, 462);
+        lblPublishers.Text = "Издательства";
+
+        gridPublishers.Location = new Point(24, 486);
+        gridPublishers.Size = new Size(600, 120);
+        gridPublishers.ReadOnly = true;
+        gridPublishers.AllowUserToAddRows = false;
+        gridPublishers.AllowUserToDeleteRows = false;
+        gridPublishers.MultiSelect = false;
+        gridPublishers.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+        gridPublishers.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+        gridPublishers.RowHeadersVisible = false;
+
+        btnAddPublisher.Location = new Point(24, 614);
         btnAddPublisher.Size = new Size(190, 32);
         btnAddPublisher.Text = "Добавить издательство";
-        btnEditPublisher = new Button();
-        btnEditPublisher.Location = new Point(234, 516);
+
+        btnEditPublisher.Location = new Point(234, 614);
         btnEditPublisher.Size = new Size(190, 32);
         btnEditPublisher.Text = "Изменить издательство";
-        btnDeletePublisher = new Button();
-        btnDeletePublisher.Location = new Point(24, 558);
-        btnDeletePublisher.Size = new Size(190, 32);
+
+        btnDeletePublisher.Location = new Point(444, 614);
+        btnDeletePublisher.Size = new Size(180, 32);
         btnDeletePublisher.Text = "Удалить издательство";
-        btnBack = new Button();
-        btnBack.Location = new Point(234, 558);
+
+        // Назад
+        btnBack.Location = new Point(24, 660);
         btnBack.Size = new Size(190, 32);
         btnBack.Text = "Назад";
+
+        // Форма
         AutoScaleDimensions = new SizeF(7F, 15F);
         AutoScaleMode = AutoScaleMode.Font;
-        ClientSize = new Size(680, 650);
+        ClientSize = new Size(680, 720);
         StartPosition = FormStartPosition.CenterScreen;
-        Text = "AuthorsGenresPublishersForm";
+        Text = "Авторы, жанры и издательства";
         Controls.Add(lblTitle);
         Controls.Add(lblAuthors);
         Controls.Add(gridAuthors);
-        Controls.Add(lblGenres);
-        Controls.Add(gridGenres);
-        Controls.Add(lblPublishers);
-        Controls.Add(gridPublishers);
         Controls.Add(btnAddAuthor);
         Controls.Add(btnEditAuthor);
         Controls.Add(btnDeleteAuthor);
+        Controls.Add(lblGenres);
+        Controls.Add(gridGenres);
         Controls.Add(btnAddGenre);
         Controls.Add(btnEditGenre);
         Controls.Add(btnDeleteGenre);
+        Controls.Add(lblPublishers);
+        Controls.Add(gridPublishers);
         Controls.Add(btnAddPublisher);
         Controls.Add(btnEditPublisher);
         Controls.Add(btnDeletePublisher);
